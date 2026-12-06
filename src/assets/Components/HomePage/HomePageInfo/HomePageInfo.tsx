@@ -10,6 +10,7 @@ export const HomePageInfo: React.FC = () => {
     const translateDistance = 10;
     const animationDuration = 500;
 
+    // Top info container
     const { ref: slideRightIntersectionRef, inView: slideRightInView } = useInView({
         threshold: observerThreshold,
         triggerOnce: true,
@@ -21,6 +22,7 @@ export const HomePageInfo: React.FC = () => {
         pause: true
     })); 
 
+    // Middle info container
     const { ref: slideLeftIntersectionRef, inView: slideLeftInView } = useInView({
         threshold: observerThreshold,
         triggerOnce: true,
@@ -32,6 +34,7 @@ export const HomePageInfo: React.FC = () => {
         pause: true
     }));
 
+    // Bottom info container
     const { ref: slideUpIntersectionRef, inView: slideUpInView } = useInView({
         threshold: observerThreshold,
         triggerOnce: true,
@@ -61,7 +64,9 @@ export const HomePageInfo: React.FC = () => {
             <div onClick={() => slideLeftApi.resume()} className="info-grid">
                 <div className="info-animation-container" ref={slideRightIntersectionRef}>
                     <animated.div style={slideRight} className="info-row">
-                        <div className="info-colorBox info-colorBox--one" />
+                        <div className="info-colorBox info-colorBox--one">
+                            <h2 className="info-title">test title</h2>
+                        </div>
                         <div className="info-textBox">Sample text for row 1</div>
                     </animated.div>
                 </div>

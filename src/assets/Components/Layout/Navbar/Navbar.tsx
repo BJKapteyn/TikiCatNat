@@ -28,7 +28,9 @@ const Navbar = () => {
                 </li>
                 ))}
                 </ul>
-                <Socials />
+                <div className="navbar-socials">
+                    <Socials /> 
+                </div>
             </div>)}
             <NavBarMini isInView={isMobile ? false : inView} />
         </nav>

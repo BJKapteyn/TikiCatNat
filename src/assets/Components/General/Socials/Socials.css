@@ -3,9 +3,6 @@
     flex-direction: row;
     justify-content: center;
     gap: 1em;
-    position: absolute;
-    top: 1em;
-    right: 1em;
 }
 
 .socials-flexitem {
@@ -19,8 +16,7 @@
 
 .socials-image {
     width: 1.5em;
-    fill: #fde5b7;
-    fill: var(--primary-purple);
+    fill: var(--accent-pink);
     transition: fill 500ms;
     -webkit-transition: fill 500ms;
     -moz-transition: fill 500ms;
@@ -29,5 +25,5 @@
 }
 
 .socials-image:hover {
-    fill: var(--secondary-purple);
+    fill: var(--primary-purple);
 }
